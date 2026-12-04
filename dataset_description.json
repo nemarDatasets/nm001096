@@ -1,0 +1,36 @@
+{
+  "Name": "A multimodal biomechanics and electromyography dataset of drop vertical jump under virtual-reality visual height",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "Authors": [
+    "Wanli Zang",
+    "Jun Wu",
+    "Chen Zhu",
+    "Qiuxia Zhang",
+    "Jiarong Wu",
+    "Xianzuo Zhang"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "MNE-BIDS",
+      "Version": "0.20.0",
+      "CodeURL": "https://mne.tools/mne-bids/"
+    }
+  ],
+  "License": "CC-BY-4.0",
+  "Version": "1.0.1",
+  "EthicsApprovals": [
+    "This study involving human participants was conducted at the Biomechanics Laboratory of Soochow University and was approved by the Ethics Committee of Soochow University (Approval No.: SUDA20240430H12)."
+  ],
+  "ReferencesAndLinks": [
+    "https://zenodo.org/records/18503500",
+    "https://doi.org/10.1038/s41597-026-08573-6"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://zenodo.org/records/18503500",
+      "DOI": "10.5281/zenodo.18503500"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}

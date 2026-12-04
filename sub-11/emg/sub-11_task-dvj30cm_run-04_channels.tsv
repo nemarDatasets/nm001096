@@ -1,0 +1,9 @@
+name	type	units	low_cutoff	high_cutoff	description	sampling_frequency	status	status_description	target_muscle
+R-RectFem	EMG	V	0.0	500.0	ElectroMyoGram	1000.0	good	n/a	right rectus femoris
+L-RectFem	EMG	V	0.0	500.0	ElectroMyoGram	1000.0	good	n/a	left rectus femoris
+L-TibAnt	EMG	V	0.0	500.0	ElectroMyoGram	1000.0	good	n/a	left tibialis anterior
+R-TibAnt	EMG	V	0.0	500.0	ElectroMyoGram	1000.0	good	n/a	right tibialis anterior
+R-Soleus	EMG	V	0.0	500.0	ElectroMyoGram	1000.0	good	n/a	right soleus
+L-Soleus	EMG	V	0.0	500.0	ElectroMyoGram	1000.0	good	n/a	left soleus
+R-BicFem	EMG	V	0.0	500.0	ElectroMyoGram	1000.0	good	n/a	right biceps femoris
+L-BicFem	EMG	V	0.0	500.0	ElectroMyoGram	1000.0	good	n/a	left biceps femoris

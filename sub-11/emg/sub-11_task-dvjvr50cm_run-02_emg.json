@@ -1,0 +1,30 @@
+{
+  "TaskName": "dvjvr50cm",
+  "Manufacturer": "Zhiyunwei",
+  "PowerLineFrequency": 50,
+  "SamplingFrequency": 1000.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 12.399,
+  "RecordingType": "continuous",
+  "EMGReference": "Bipolar differential per sensor",
+  "EMGGround": "n/a",
+  "EMGPlacementScheme": "Other",
+  "EMGPlacementSchemeDescription": "Bilateral lower-limb surface EMG electrodes (SENIAM guidelines) over right rectus femoris, left rectus femoris, left tibialis anterior, right tibialis anterior, right soleus, left soleus, right biceps femoris, left biceps femoris.",
+  "EEGChannelCount": 0,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 8,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "HardwareFilters": {
+    "Bandpass": {
+      "HighpassCutoff": 20,
+      "LowpassCutoff": 450,
+      "Type": "Butterworth",
+      "Order": 3
+    }
+  },
+  "ManufacturersModelName": "YW-wireless",
+  "TaskDescription": "Drop vertical jump (DVJ) from 30 cm box under VR50cm visual-height condition.",
+  "InstitutionName": "Soochow University"
+}

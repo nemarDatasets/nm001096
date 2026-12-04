@@ -1,0 +1,13 @@
+name	type	units	low_cutoff	high_cutoff	description	sampling_frequency	status	status_description	target_muscle
+L-GlutMax	EMG	V	0.0	500.0	ElectroMyoGram	1000.0	good	n/a	left gluteus maximus
+R-RectFem	EMG	V	0.0	500.0	ElectroMyoGram	1000.0	good	n/a	right rectus femoris
+L-RectFem	EMG	V	0.0	500.0	ElectroMyoGram	1000.0	good	n/a	left rectus femoris
+L-TibAnt	EMG	V	0.0	500.0	ElectroMyoGram	1000.0	good	n/a	left tibialis anterior
+R-TibAnt	EMG	V	0.0	500.0	ElectroMyoGram	1000.0	good	n/a	right tibialis anterior
+R-Gastroc	EMG	V	0.0	500.0	ElectroMyoGram	1000.0	good	n/a	right medial gastrocnemius
+R-Soleus	EMG	V	0.0	500.0	ElectroMyoGram	1000.0	good	n/a	right soleus
+L-Gastroc	EMG	V	0.0	500.0	ElectroMyoGram	1000.0	good	n/a	left medial gastrocnemius
+L-Soleus	EMG	V	0.0	500.0	ElectroMyoGram	1000.0	good	n/a	left soleus
+R-GlutMax	EMG	V	0.0	500.0	ElectroMyoGram	1000.0	good	n/a	right gluteus maximus
+R-BicFem	EMG	V	0.0	500.0	ElectroMyoGram	1000.0	good	n/a	right biceps femoris
+L-BicFem	EMG	V	0.0	500.0	ElectroMyoGram	1000.0	good	n/a	left biceps femoris

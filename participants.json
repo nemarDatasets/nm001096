@@ -1,0 +1,34 @@
+{
+  "sex": {
+    "Description": "Biological sex",
+    "Levels": {
+      "M": "Male",
+      "F": "Female"
+    }
+  },
+  "age": {
+    "Description": "Participant age",
+    "Units": "years"
+  },
+  "weight_kg": {
+    "Description": "Body mass",
+    "Units": "kg"
+  },
+  "height_cm": {
+    "Description": "Standing height",
+    "Units": "cm"
+  },
+  "dominant_side": {
+    "Description": "Self-reported dominant lower limb"
+  },
+  "ankle_instability_side": {
+    "Description": "Affected ankle side for chronic ankle instability (CAI), or Healthy for controls"
+  },
+  "group": {
+    "Description": "Clinical cohort",
+    "Levels": {
+      "CAI": "Chronic ankle instability",
+      "Control": "Non-CAI healthy control"
+    }
+  }
+}
