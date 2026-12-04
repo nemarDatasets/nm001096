@@ -1,0 +1,86 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Wanli Zang": {
+      "orcid": "0000-0002-9712-4557"
+    },
+    "Jun Wu": {},
+    "Chen Zhu": {},
+    "Qiuxia Zhang": {},
+    "Jiarong Wu": {
+      "orcid": "0009-0001-7862-0600"
+    },
+    "Xianzuo Zhang": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.18503500",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/s41597-026-08573-6",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001096",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001096",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "A multimodal biomechanics and electromyography dataset of drop vertical jump under virtual-reality visual height",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "emg"
+  ],
+  "resource_type_specific": "EMG Dataset",
+  "sizes": [
+    "144 MB (339 files)"
+  ],
+  "formats": [
+    ".bdf",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".yml"
+  ],
+  "description": "A multimodal dataset of bilateral lower-limb surface electromyography and biomechanics recorded from 17 participants, including individuals with chronic ankle instability (CAI) and non-CAI controls, performing drop vertical jumps. Conditions comprised a real-world 30 cm drop and virtual-reality visual heights of 0, 10, 30 and 50 cm. The dataset supports study of how visual height perturbations affect neuromuscular control and landing biomechanics.",
+  "methods_description": "Bilateral lower-limb surface EMG was recorded at 1000 Hz with a YW wireless system using a 20-450 Hz third-order hardware bandpass filter. Participants performed drop vertical jumps under a real 30 cm condition and virtual-reality visual-height conditions of 0, 10, 30 and 50 cm.",
+  "keywords": [
+    {
+      "term": "Electromyography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
+    },
+    {
+      "term": "Biomechanical Phenomena",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001696"
+    },
+    {
+      "term": "Virtual Reality",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000076142"
+    },
+    {
+      "term": "drop vertical jump"
+    },
+    {
+      "term": "chronic ankle instability"
+    },
+    {
+      "term": "visual height perturbation"
+    }
+  ],
+  "source_hash": "bb7b1ca4da7179930a5741499c1b7f5cdf13e692296b26bdba6ca435bf10511f"
+}
