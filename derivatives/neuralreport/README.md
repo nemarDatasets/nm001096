@@ -1,6 +1,6 @@
 # NeuralReport Quality Control & Feasibility Report
 
-Automated signal quality and feasibility summary for `A multimodal biomechanics and electromyography dataset of drop vertical jump under virtual-reality visual height`.
+Automated signal quality and feasibility summary for `A multimodal biomechanics and electromyography dataset of drop vertical jump under virtual-reality visual height perturbations in individuals with and without chronic ankle instability`.
 
 - **QC Status**: PASSED
 - **Modality**: EMG

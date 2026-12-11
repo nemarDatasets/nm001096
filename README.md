@@ -1,6 +1,8 @@
-# A multimodal biomechanics and electromyography dataset of drop vertical jump under virtual-reality visual height
+# A multimodal biomechanics and electromyography dataset of drop vertical jump under virtual-reality visual height perturbations in individuals with and without chronic ankle instability
 
 ## Overview
+
+**Scope: This NEMAR BIDS conversion contains only the lower-limb surface electromyography (sEMG) subset (17 participants, bilateral lower-limb sEMG at 1000 Hz) from the multimodal Zenodo release (https://doi.org/10.5281/zenodo.18503500, Version 1, CC-BY-4.0); source kinematics and ground reaction forces from the upstream Zenodo release are not included.**
 
 Bilateral lower-limb surface EMG recordings (1000 Hz, YW-wireless, 20-450 Hz 3rd-order hardware bandpass) from 17 participants (CAI and non-CAI controls) performing drop vertical jumps under real-world 30 cm and virtual-reality visual-height conditions (0, 10, 30, 50 cm).
 
@@ -15,7 +17,7 @@ Approved by the Ethics Committee of Soochow University (Approval No.: SUDA202404
 
 ## Citation and contact
 
-Wanli Zang, Jun Wu, Chen Zhu, Qiuxia Zhang, Jiarong Wu, Xianzuo Zhang. "A multimodal biomechanics and electromyography dataset of drop vertical jump under virtual-reality visual height". https://zenodo.org/records/18503500. This deposit is a signal-identical BIDS conversion of that release.
+Wanli Zang, Jun Wu, Chen Zhu, Qiuxia Zhang, Jiarong Wu, Xianzuo Zhang. "A multimodal biomechanics and electromyography dataset of drop vertical jump under virtual-reality visual height". https://zenodo.org/records/18503500.
 
 ## Licence and ethics status (2026-12-04)
 

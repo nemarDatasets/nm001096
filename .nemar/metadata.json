@@ -35,7 +35,7 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "A multimodal biomechanics and electromyography dataset of drop vertical jump under virtual-reality visual height",
+  "title": "A multimodal biomechanics and electromyography dataset of drop vertical jump under virtual-reality visual height perturbations in individuals with and without chronic ankle instability",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "resource_type_general": "Dataset",
@@ -54,7 +54,7 @@
     ".tsv",
     ".yml"
   ],
-  "description": "A multimodal dataset of bilateral lower-limb surface electromyography and biomechanics recorded from 17 participants, including individuals with chronic ankle instability (CAI) and non-CAI controls, performing drop vertical jumps. Conditions comprised a real-world 30 cm drop and virtual-reality visual heights of 0, 10, 30 and 50 cm. The dataset supports study of how visual height perturbations affect neuromuscular control and landing biomechanics.",
+  "description": "Scope: This NEMAR BIDS conversion contains only the lower-limb surface electromyography (sEMG) subset (17 participants, bilateral lower-limb sEMG at 1000 Hz) from the multimodal Zenodo release (https://doi.org/10.5281/zenodo.18503500, Version 1, CC-BY-4.0); source kinematics and ground reaction forces from the upstream Zenodo release are not included.",
   "methods_description": "Bilateral lower-limb surface EMG was recorded at 1000 Hz with a YW wireless system using a 20-450 Hz third-order hardware bandpass filter. Participants performed drop vertical jumps under a real 30 cm condition and virtual-reality visual-height conditions of 0, 10, 30 and 50 cm.",
   "keywords": [
     {

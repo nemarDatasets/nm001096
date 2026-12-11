@@ -1,3 +1,8 @@
+1.0.2 2026-12-11
+  - Clarified prominently in README and .nemar/metadata.json description that this NEMAR release includes only the lower-limb surface EMG subset (17 participants) and excludes source kinematics and ground reaction forces per denial UID 221377, while aligning Name with the full Zenodo v1 title.
+  - Pinned SourceDatasets Version="1" on Zenodo 10.5281/zenodo.18503500 (CC-BY-4.0), scrubbed README boilerplate, added LICENSE and .gitattributes.
+  - Version in dataset_description.json set to 1.0.2 (was 1.0.1).
+
 1.0.1 2026-12-04
   - normalized SourceDatasets DOI to bare identifier.
   - added README citation section.
