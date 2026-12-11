@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "A multimodal biomechanics and electromyography dataset of drop vertical jump under virtual-reality visual height perturbations in individuals with and without chronic ankle instability",
-  "description": "This dataset contains bilateral lower-limb surface electromyography (sEMG) recorded at 1000 Hz from 17 participants, with and without chronic ankle instability, performing drop vertical jumps. Conditions were a real-world 30 cm drop and virtual-reality visual-height perturbations of 0, 10, 30 and 50 cm. It is the sEMG-only BIDS subset of a larger multimodal biomechanics release; kinematics and ground reaction forces are not included.",
-  "methods_description": "Bilateral lower-limb surface EMG was recorded with a wireless YW system at 1000 Hz with a 20-450 Hz 3rd-order hardware bandpass. Participants, CAI and non-CAI controls, performed drop vertical jumps in a real-world 30 cm condition and in virtual-reality visual-height conditions (0, 10, 30, 50 cm). Data were collected at the Biomechanics Laboratory of Soochow University.",
+  "description": "This dataset contains bilateral lower-limb surface electromyography (sEMG) recorded at 1000 Hz from 17 participants, with and without chronic ankle instability (CAI), while performing drop vertical jumps. Jumps were performed under a real-world 30 cm condition and virtual-reality visual-height conditions of 0, 10, 30 and 50 cm. It is the sEMG subset of a larger multimodal biomechanics release, converted to BIDS.",
+  "methods_description": "Bilateral lower-limb surface EMG was recorded at 1000 Hz with a YW wireless system using a 20-450 Hz 3rd-order hardware bandpass filter. Participants performed drop vertical jumps in a real-world 30 cm condition and in virtual-reality visual-height conditions of 0, 10, 30 and 50 cm. Data were collected at the Biomechanics Laboratory of Soochow University.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -25,6 +25,9 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
     },
     {
+      "term": "EMG"
+    },
+    {
       "term": "chronic ankle instability"
     },
     {
@@ -38,9 +41,6 @@
     },
     {
       "term": "biomechanics"
-    },
-    {
-      "term": "lower limb"
     }
   ],
   "related_identifiers": [
@@ -81,5 +81,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "bb598bb4f8e0ee3084c6a5a30f9f00f831a75b5b843b98dfb48511eb617fa919"
+  "source_hash": "56c866ad5280777cafaeae476495847b3f0830e40f0c20ba8daee73b70c74544"
 }
