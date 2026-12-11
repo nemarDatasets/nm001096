@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "A multimodal biomechanics and electromyography dataset of drop vertical jump under virtual-reality visual height perturbations in individuals with and without chronic ankle instability",
+  "description": "This dataset contains bilateral lower-limb surface electromyography (sEMG) recorded at 1000 Hz from 17 participants, with and without chronic ankle instability, performing drop vertical jumps. Conditions were a real-world 30 cm drop and virtual-reality visual-height perturbations of 0, 10, 30 and 50 cm. It is the sEMG-only BIDS subset of a larger multimodal biomechanics release; kinematics and ground reaction forces are not included.",
+  "methods_description": "Bilateral lower-limb surface EMG was recorded with a wireless YW system at 1000 Hz with a 20-450 Hz 3rd-order hardware bandpass. Participants, CAI and non-CAI controls, performed drop vertical jumps in a real-world 30 cm condition and in virtual-reality visual-height conditions (0, 10, 30, 50 cm). Data were collected at the Biomechanics Laboratory of Soochow University.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Wanli Zang": {
       "orcid": "0000-0002-9712-4557"
@@ -13,6 +18,31 @@
     },
     "Xianzuo Zhang": {}
   },
+  "keywords": [
+    {
+      "term": "Electromyography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
+    },
+    {
+      "term": "chronic ankle instability"
+    },
+    {
+      "term": "drop vertical jump"
+    },
+    {
+      "term": "virtual reality"
+    },
+    {
+      "term": "visual height perturbation"
+    },
+    {
+      "term": "biomechanics"
+    },
+    {
+      "term": "lower limb"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.18503500",
@@ -35,14 +65,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "A multimodal biomechanics and electromyography dataset of drop vertical jump under virtual-reality visual height perturbations in individuals with and without chronic ankle instability",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EMG Dataset",
   "modalities": [
     "emg"
   ],
-  "resource_type_specific": "EMG Dataset",
   "sizes": [
     "144 MB (339 files)"
   ],
@@ -54,33 +81,5 @@
     ".tsv",
     ".yml"
   ],
-  "description": "Scope: This NEMAR BIDS conversion contains only the lower-limb surface electromyography (sEMG) subset (17 participants, bilateral lower-limb sEMG at 1000 Hz) from the multimodal Zenodo release (https://doi.org/10.5281/zenodo.18503500, Version 1, CC-BY-4.0); source kinematics and ground reaction forces from the upstream Zenodo release are not included.",
-  "methods_description": "Bilateral lower-limb surface EMG was recorded at 1000 Hz with a YW wireless system using a 20-450 Hz third-order hardware bandpass filter. Participants performed drop vertical jumps under a real 30 cm condition and virtual-reality visual-height conditions of 0, 10, 30 and 50 cm.",
-  "keywords": [
-    {
-      "term": "Electromyography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
-    },
-    {
-      "term": "Biomechanical Phenomena",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D001696"
-    },
-    {
-      "term": "Virtual Reality",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000076142"
-    },
-    {
-      "term": "drop vertical jump"
-    },
-    {
-      "term": "chronic ankle instability"
-    },
-    {
-      "term": "visual height perturbation"
-    }
-  ],
-  "source_hash": "bb7b1ca4da7179930a5741499c1b7f5cdf13e692296b26bdba6ca435bf10511f"
+  "source_hash": "bb598bb4f8e0ee3084c6a5a30f9f00f831a75b5b843b98dfb48511eb617fa919"
 }
