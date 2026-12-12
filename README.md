@@ -8,6 +8,11 @@
 
 Bilateral lower-limb surface EMG recordings (1000 Hz, YW-wireless, 20-450 Hz 3rd-order hardware bandpass) from 17 participants (CAI and non-CAI controls) performing drop vertical jumps under real-world 30 cm and virtual-reality visual-height conditions (0, 10, 30, 50 cm).
 
+
+## Scope
+
+This deposit contains **only the lower-limb surface EMG subset** of the multimodal Zenodo release (DOI: `10.5281/zenodo.18503500`, https://zenodo.org/records/18503500). Source kinematics and ground reaction forces are **not included** in this deposit.
+
 ## Ethics
 
 Approved by the Ethics Committee of Soochow University (Approval No.: SUDA20240430H12); all participants provided written informed consent.
