@@ -18,7 +18,7 @@
     }
   ],
   "License": "CC-BY-4.0",
-  "Version": "1.0.2",
+  "Version": "1.0.3",
   "EthicsApprovals": [
     "This study involving human participants was conducted at the Biomechanics Laboratory of Soochow University and was approved by the Ethics Committee of Soochow University (Approval No.: SUDA20240430H12)."
   ],
@@ -34,5 +34,6 @@
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
-  "DatasetDOI": "10.82901/nemar.nm001096"
+  "DatasetDOI": "10.82901/nemar.nm001096",
+  "DatasetVersion": "1.0.3"
 }
