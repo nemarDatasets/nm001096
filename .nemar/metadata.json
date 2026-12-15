@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "A multimodal biomechanics and electromyography dataset of drop vertical jump under virtual-reality visual height perturbations in individuals with and without chronic ankle instability",
-  "description": "This dataset provides bilateral lower-limb surface electromyography (sEMG) recorded at 1000 Hz from 17 participants, including individuals with chronic ankle instability (CAI) and non-CAI controls, during drop vertical jumps. Jumps were performed from a real 30 cm platform and under virtual-reality visual-height conditions (0, 10, 30 and 50 cm). It is the sEMG subset of a larger multimodal biomechanics release, converted to BIDS; kinematics and ground reaction forces are not included.",
-  "methods_description": "Bilateral lower-limb surface EMG was recorded with a wireless YW system at 1000 Hz with a 20-450 Hz 3rd-order hardware bandpass filter. Participants performed drop vertical jumps in one real-world 30 cm condition and four virtual-reality visual-height conditions (0, 10, 30, 50 cm). The study was conducted at the Biomechanics Laboratory of Soochow University.",
+  "description": "This dataset provides bilateral lower-limb surface electromyography (sEMG) recorded at 1000 Hz from 17 participants, with and without chronic ankle instability, during drop vertical jumps. Trials were performed under a real-world 30 cm height and virtual-reality visual-height perturbations of 0, 10, 30 and 50 cm. It is the sEMG subset of a larger multimodal biomechanics release and excludes kinematics and ground reaction forces.",
+  "methods_description": "Bilateral lower-limb surface EMG was recorded with a YW-wireless system at 1000 Hz with a 20-450 Hz 3rd-order hardware bandpass filter. Participants with chronic ankle instability and non-CAI controls performed drop vertical jumps in a real-world 30 cm condition and in virtual-reality visual-height conditions (0, 10, 30, 50 cm).",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -25,22 +25,19 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
     },
     {
-      "term": "chronic ankle instability"
+      "term": "Chronic ankle instability"
     },
     {
-      "term": "drop vertical jump"
+      "term": "Drop vertical jump"
     },
     {
-      "term": "virtual reality"
+      "term": "Virtual reality"
     },
     {
-      "term": "biomechanics"
+      "term": "Biomechanics"
     },
     {
-      "term": "visual height perturbation"
-    },
-    {
-      "term": "lower limb"
+      "term": "Visual height perturbation"
     }
   ],
   "related_identifiers": [
@@ -81,5 +78,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "24ea2981b4627191169af6ba7eb9feedd5247d37defde8927df625e140b2f3e1"
+  "source_hash": "28180abd4f73777b8d26cf38f221019e75f926c6a4de10a45fd073ebd227dc61"
 }
